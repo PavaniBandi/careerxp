@@ -1,0 +1,28 @@
+DNS - Domain Name System
+HTML - Hyper Text markup language
+CSS - Cascading STyle Sheet
+JS - JavaScript
+
+<h1>2+2
+
+2+2
+
+Visual Studio Code
+Eemmet Shortcut
+
+OG - Open Graph tags
+
+
+Text Formatting
+b -  bold
+strong
+i
+Em 
+mark
+del
+sup
+sub
+
+Lists:
+Ordered
+UnOrdered
