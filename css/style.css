@@ -1,0 +1,72 @@
+/* h1 {
+  color: blue;
+} */
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+/* Universal Selector */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Element Selector */
+p {
+  color: blue;
+}
+
+/* Class Selector */
+.intro {
+  font-size: 18px;
+}
+
+.highlight {
+  background-color: yellow;
+}
+/* ID Selector */
+#someID {
+  color: aqua;
+}
+
+/* Descendant Selector */
+.card p {
+  color: blueviolet;
+}
+
+/* Attribute Selector */
+input[type="text"] {
+  padding: 8px;
+}
+
+.color-demo {
+  color: beige;
+  background-color: #00ffff; /* Hex Code*/
+  /* color: rgb(19, 121, 164) */
+  /* color: hsl */
+}
+
+/* Units */
+/* 
+px - Pixel Absolute
+% - Relative
+em - Relative
+1 rem = 16px
+rem - Relative
+vh/vw - View Height/ View Width 100vw = 100% screen width
+*/
+
+html {
+  font-size: 16px;
+}
+
+.banner {
+  height: 100vh;
+  padding: 2.5rem;
+}
+
+.post-title {
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 16px;
+  font-weight: 700; /* Bold*/
+  letter-spacing: 1px;
+  line-height: 1.6em;
+  text-transform: capitalize;
+}
