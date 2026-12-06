@@ -32,9 +32,9 @@ p {
 }
 
 /* Attribute Selector */
-input[type="text"] {
+/* input[type="text"] {
   padding: 8px;
-}
+} */
 
 .color-demo {
   color: beige;
@@ -57,6 +57,18 @@ html {
   font-size: 16px;
 }
 
+.parent {
+  font-size: 20px;
+}
+
+.text-em {
+  font-size: 1.5em;
+}
+
+.text-rem {
+  font-size: 1.5rem;
+}
+
 .banner {
   height: 100vh;
   padding: 2.5rem;
@@ -69,4 +81,52 @@ html {
   letter-spacing: 1px;
   line-height: 1.6em;
   text-transform: capitalize;
+}
+
+.box-one {
+  width: 200px;
+  height: 200px;
+  background-color: #00ffff;
+  padding: 20px 10px 5px;
+  border: 5px solid navy;
+  margin: 30px;
+  box-sizing: border-box;
+}
+
+.test {
+  display: inline-block;
+  width: 120px;
+  height: 120px;
+  padding: 8px;
+  background-color: aqua;
+}
+/* display:none, visibility: hidden */
+
+:root {
+  --primary-color: #ffffff;
+  --red-color: #ff0000;
+}
+
+.dummy {
+  background-color: var(--red-color, var(--primary-color), #fffff3);
+  padding: var(--default-padding, 16px);
+}
+
+.btn:hover {
+  /* color: var(--red-color); */
+  background-color: aquamarine;
+}
+
+.sample-input:focus {
+  outline: 2px solid var(--red-color);
+}
+
+.list-class li:nth-child(even) {
+  background-color: #ff0000;
+}
+
+.required::after {
+  content: "*";
+  color: var(--red-color);
+  font-weight: bold;
 }

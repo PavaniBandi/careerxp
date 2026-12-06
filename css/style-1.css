@@ -1,0 +1,52 @@
+.box-static {
+  position: static;
+  background-color: aqua;
+  padding: 20px;
+  top: 50px;
+}
+
+.box-rel {
+  position: relative;
+  background-color: aqua;
+  padding: 20px;
+  top: 50px;
+  left: 20px;
+}
+
+.card {
+  position: relative;
+  width: 200ox;
+  height: 100px;
+  background: red;
+  padding: 20px;
+}
+.tag {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: white;
+}
+
+.btn-fixed {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: green;
+}
+
+.text-class {
+  height: 1500px;
+}
+
+.sticky-nav {
+  position: sticky;
+  top: 0;
+}
+
+.left-img {
+  float: right;
+}
+
+.clear-eg {
+  clear: both;
+}
