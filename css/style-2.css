@@ -1,5 +1,23 @@
-.nav {
+/* .nav {
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
+} */
+
+.flex-box {
+  display: flex;
+  border: 2px solid black;
+  padding: 10px;
+  /* flex-direction: row-reverse; */
+  /* gap: 10px; */
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background-color: aqua;
+  padding: 20px;
+  width: 180px;
 }
